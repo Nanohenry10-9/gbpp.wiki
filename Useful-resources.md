@@ -1,4 +1,4 @@
-Here are listed some documents and other places which were of great help (and still are!) when debugging gbpp.
+Here are listed some documents and other places which were of great help (and still are!) when working on and debugging gbpp.
 
 * Pastraiser's opcode table<br>
 http://www.pastraiser.com/cpu/gameboy/gameboy_opcodes.html<br>

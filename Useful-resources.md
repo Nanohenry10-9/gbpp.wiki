@@ -10,8 +10,8 @@ This talk from 33C3 provides a great visual explanation of all of the components
 
 * Pan Docs<br>
 http://gbdev.gg8.se/wiki/articles/Pan_Docs<br>
-The Pan Docs explain everything very technically and for example lists all the memory addresses for I/O registers.
+The Pan Docs explain everything very technically and in detail.
 
 * Game Boy: Complete Technical Reference<br>
 https://gekkio.fi/files/gb-docs/gbctr.pdf<br>
-This document clearly explains the features and opcodes in the Game Boy's processor complete with pseudo-code samples. However, it is incomplete (WIP) and is missing most of the instructions.
+This document clearly explains the features and opcodes in the Game Boy's processor complete with pseudo-code samples. However, it is incomplete (I guess it's a WIP) and is missing most of the instructions.
